@@ -1,4 +1,0 @@
-Running: xsim.dir/tb_uart_behav/xsimk.exe -simmode gui -wdb tb_uart_behav.wdb -simrunnum 0 -socket 64504
-Design successfully loaded
-Design Loading Memory Usage: 14888 KB (Peak: 14888 KB)
-Design Loading CPU Usage: 77 ms

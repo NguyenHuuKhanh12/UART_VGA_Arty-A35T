@@ -1,7 +1,0 @@
-Running: xsim.dir/uart_vga_top_behav/xsimk.exe -simmode gui -wdb uart_vga_top_behav.wdb -simrunnum 0 -socket 53716
-Design successfully loaded
-Design Loading Memory Usage: 11972 KB (Peak: 11972 KB)
-Design Loading CPU Usage: 30 ms
-Simulation completed
-Simulation Memory Usage: 12956 KB (Peak: 12956 KB)
-Simulation CPU Usage: 77 ms
