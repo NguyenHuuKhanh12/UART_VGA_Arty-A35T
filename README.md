@@ -1,52 +1,96 @@
-# Thiết kế hệ thống hiển thị dữ liệu UART lên màn hình VGA trên kit FPGA Arty A7-35T
+# THIẾT KẾ HỆ THỐNG HIỂN THỊ DỮ LIỆU UART LÊN MÀN HÌNH VGA TRÊN KIT FPGA ARTY A7-35T
 
-## Giới thiệu
+## 1. Giới thiệu đề tài
 
-Đề tài thực hiện thiết kế hệ thống tiếp nhận dữ liệu từ máy tính thông qua giao tiếp UART, xử lý dữ liệu trên FPGA và hiển thị nội dung lên màn hình VGA.
+Đề tài thực hiện thiết kế hệ thống tiếp nhận dữ liệu từ máy tính thông qua giao tiếp UART, xử lý dữ liệu trên FPGA và hiển thị các ký tự lên màn hình VGA.
 
 Hệ thống được thiết kế bằng ngôn ngữ VHDL trên phần mềm Vivado 2025.1, sử dụng kit FPGA Arty A7-35T kết hợp với module Pmod VGA.
 
-## Chức năng chính
+## 2. Chức năng của hệ thống
 
-- Tiếp nhận và xử lý dữ liệu UART.
-- Giải mã và hiển thị ký tự ASCII.
-- Lưu trữ nội dung hiển thị trong bộ nhớ Text RAM.
-- Tạo tín hiệu đồng bộ và tín hiệu màu VGA.
-- Điều khiển con trỏ, màu sắc và nội dung hiển thị.
-- Mô phỏng và kiểm tra hoạt động của hệ thống bằng testbench.
+- Tiếp nhận và xử lý dữ liệu từ máy tính thông qua giao tiếp UART.
+- Giải mã và hiển thị các ký tự ASCII.
+- Lưu trữ dữ liệu hiển thị trong bộ nhớ Text RAM.
+- Tạo tín hiệu đồng bộ và tín hiệu màu RGB cho màn hình VGA.
+- Hiển thị văn bản với độ phân giải 640 × 480 pixel.
+- Hỗ trợ hiển thị 80 cột và 30 hàng ký tự.
+- Điều khiển vị trí con trỏ, màu sắc, xuống dòng, xóa ký tự và cuộn màn hình.
+- Hỗ trợ một số lệnh điều khiển ANSI.
 
-## Phần cứng và công cụ sử dụng
+## 3. Phần cứng và công cụ sử dụng
 
-- Kit FPGA Digilent Arty A7-35T.
-- Module Pmod VGA.
-- Màn hình VGA.
-- Phần mềm Vivado 2025.1.
-- Ngôn ngữ thiết kế VHDL.
-- Công cụ mô phỏng Vivado XSim.
+| Thành phần | Thông tin |
+|---|---|
+| Kit FPGA | Digilent Arty A7-35T |
+| Chip FPGA | XC7A35TICSG324-1L |
+| Module hiển thị | Pmod VGA |
+| Phần mềm thiết kế | Vivado 2025.1 |
+| Ngôn ngữ thiết kế | VHDL |
+| Công cụ mô phỏng | Vivado XSim |
+| Clock hệ thống | 100 MHz |
+| Pixel clock | 25,2 MHz |
+| Độ phân giải VGA | 640 × 480 pixel |
+| Tần số làm tươi | 60 Hz |
+| Kích thước ký tự | 8 × 16 pixel |
 
-## Nội dung repository
+## 4. Mã nguồn và tài liệu
 
-- `UART_VGA.xpr`: File project Vivado.
-- `UART_VGA.srcs/`: Mã nguồn VHDL, file XDC và testbench.
-- Báo cáo PDF: Trình bày cơ sở lý thuyết, thiết kế hệ thống, quá trình mô phỏng và thực nghiệm.
+- [Project Vivado](./UART_VGA.xpr)
+- [Mã nguồn VHDL](./UART_VGA.srcs/sources_1/new)
+- [File ràng buộc chân FPGA (XDC)](./UART_VGA.srcs/constrs_1/new)
+- [Testbench mô phỏng](./UART_VGA.srcs/sim_1/new)
+- [Báo cáo đề tài (PDF)](./Bao_cao_UART_VGA_Arty_A7.pdf)
 
-## Hướng dẫn sử dụng
+## 5. Hướng dẫn sử dụng
 
-1. Tải hoặc clone repository về máy tính.
+### Mở project và mô phỏng
+
+1. Tải repository về máy tính.
 2. Mở file `UART_VGA.xpr` bằng Vivado 2025.1.
-3. Chạy Behavioral Simulation để kiểm tra hoạt động của hệ thống.
-4. Thực hiện Synthesis, Implementation và Generate Bitstream.
-5. Nạp chương trình xuống kit FPGA Arty A7-35T.
-6. Kết nối Pmod VGA và sử dụng Serial Terminal để truyền dữ liệu từ máy tính.
+3. Kiểm tra module thiết kế cấp cao nhất là `uart_vga_top`.
+4. Chọn `tb_uart` làm Simulation Top.
+5. Thực hiện Run Behavioral Simulation để kiểm tra hoạt động của hệ thống.
 
-## Báo cáo đề tài
+### Tổng hợp và triển khai trên FPGA
 
-Thông tin chi tiết về kiến trúc hệ thống, nguyên lý hoạt động, thiết kế các module và kết quả thực hiện được trình bày trong file báo cáo PDF đính kèm trong repository.
+1. Thực hiện Run Synthesis.
+2. Thực hiện Run Implementation.
+3. Thực hiện Generate Bitstream.
+4. Kết nối kit Arty A7-35T với máy tính.
+5. Sử dụng Hardware Manager để nạp chương trình xuống FPGA.
+6. Kết nối module Pmod VGA vào hai cổng JB và JC trên kit.
+7. Kết nối màn hình VGA và sử dụng phần mềm Serial Terminal để truyền dữ liệu từ máy tính.
 
-## Thông tin sinh viên
+### Cấu hình giao tiếp UART
 
-- Sinh viên thực hiện: Nguyễn Hữu Khánh
-- Mã sinh viên: DT070126
-- Giảng viên hướng dẫn: ThS. Nguyễn Thanh Ngọc
-- Học viện Kỹ thuật Mật mã
+| Thông số | Giá trị |
+|---|---|
+| Baud rate | 115200 bps |
+| Data bits | 8 |
+| Parity | None |
+| Stop bits | 1 |
+| Flow control | None |
 
+## 6. Báo cáo đề tài
+
+Nội dung chi tiết về cơ sở lý thuyết, kiến trúc hệ thống, nguyên lý hoạt động, thiết kế các module, kết quả mô phỏng và thực nghiệm được trình bày trong báo cáo đề tài.
+
+**[Xem báo cáo đầy đủ tại đây (PDF)](./Bao_cao_UART_VGA_Arty_A7.pdf)**
+
+## 7. Tài nguyên và tài liệu tham khảo
+
+- [AMD Vivado Design Suite](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vivado.html)
+- [Digilent Arty A7 Reference Manual](https://digilent.com/reference/programmable-logic/arty-a7/reference-manual)
+- [Digilent Pmod VGA Reference Manual](https://digilent.com/reference/pmod/pmodvga/reference-manual)
+- [Digilent XDC Constraints](https://github.com/Digilent/digilent-xdc)
+
+Dữ liệu font ký tự ASCII 8 × 16 được xây dựng dựa trên DejaVu Sans Mono.
+
+Giấy phép sử dụng font: [DejaVu Font License](./licenses/DEJAVU_FONT_LICENSE.txt).
+
+## 8. Thông tin sinh viên
+
+- **Sinh viên thực hiện:** Nguyễn Hữu Khánh
+- **Mã sinh viên:** DT070126
+- **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
+- **Đơn vị:** Học viện Kỹ thuật Mật mã
