@@ -1,0 +1,18 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sim_1/new/tb_uart.vhd,1797777649,vhdl,,,,tb_uart,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/byte_fifo.vhd,1794732359,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_core.vhd,,,byte_fifo,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/clock_25m2.vhd,1794732644,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/uart_vga_top.vhd,,,clock_25m2,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/debounce_button.vhd,1794732612,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/uart_vga_top.vhd,,,debounce_button,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/font_pkg.vhd,1794732284,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/font_rom.vhd,,,font_pkg,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/font_rom.vhd,1794732473,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/text_renderer.vhd,,,font_rom,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_core.vhd,1794732576,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sim_1/new/tb_uart.vhd,,,terminal_core,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_ctrl.vhd,1797777538,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_core.vhd,,,terminal_ctrl,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_pkg.vhd,1794732122,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sim_1/new/tb_uart.vhd;D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/byte_fifo.vhd;D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/font_pkg.vhd;D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/font_rom.vhd;D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_core.vhd;D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_ctrl.vhd;D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/text_ram.vhd;D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/text_renderer.vhd;D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/uart_rx.vhd;D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/vga_timing.vhd,,,terminal_pkg,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/text_ram.vhd,1794732440,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_core.vhd,,,text_ram,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/text_renderer.vhd,1794732841,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_core.vhd,,,text_renderer,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/uart_rx.vhd,1794732318,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_core.vhd,,,uart_rx,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/uart_vga_top.vhd,1794732673,vhdl2008,,,,uart_vga_top,,,,,,,,
+D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/vga_timing.vhd,1794732500,vhdl2008,D:/Vivado_file/UART_VGA/UART_VGA.srcs/sources_1/new/terminal_core.vhd,,,vga_timing,,,,,,,,
