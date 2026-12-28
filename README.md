@@ -77,7 +77,7 @@ Hệ thống được tổ chức theo phương pháp thiết kế phân cấp (
 
 | Module | Chức năng |
 |---|---|
-| `uart_vga_top.vhd` | Module cấp cao nhất, kết nối các khối chức năng với phần cứng FPGA. |
+| `uart_vga_top.vhd` | Module kết nối các khối chức năng với phần cứng FPGA. |
 | `terminal_core.vhd` | Tích hợp các khối tiếp nhận, xử lý, lưu trữ và hiển thị dữ liệu. |
 | `uart_rx.vhd` | Tiếp nhận dữ liệu UART và chuyển đổi dữ liệu nối tiếp thành byte 8 bit. |
 | `byte_fifo.vhd` | Lưu đệm dữ liệu UART trước khi chuyển đến khối điều khiển terminal. |
