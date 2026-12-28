@@ -213,3 +213,14 @@ Giấy phép font: [DejaVu Font License](./licenses/DEJAVU_FONT_LICENSE.txt).
 
 Nguồn hình minh họa kiến trúc tổng quan: GitDiagram.
 
+## 13. Kết quả thực nghiệm
+
+Video dưới đây minh họa quá trình kiểm thử hệ thống UART – VGA
+trên kit FPGA Arty A7-35T.
+
+- Truyền dữ liệu UART từ máy tính.
+- Hiển thị ký tự và màu sắc trên màn hình VGA.
+- Kiểm tra các chức năng điều khiển hiển thị.
+- Kiểm tra hoạt động của nút nhấn và công tắc.
+
+**[Xem video demo thực nghiệm](./docs/demo_uart_vga.mp4)**
