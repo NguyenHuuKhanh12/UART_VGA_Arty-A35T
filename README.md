@@ -223,4 +223,8 @@ trên kit FPGA Arty A7-35T.
 - Kiểm tra các chức năng điều khiển hiển thị.
 - Kiểm tra hoạt động của nút nhấn và công tắc.
 
-**[Xem video demo thực nghiệm](./docs/demo_uart_vga.mp4)**
+
+
+https://github.com/user-attachments/assets/0efeb1e9-82bd-4b6b-b85e-6b7886ad4c6a
+
+
